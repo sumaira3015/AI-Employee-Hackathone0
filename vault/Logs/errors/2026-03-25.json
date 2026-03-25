@@ -1,0 +1,83 @@
+{
+  "date": "2026-03-25",
+  "entries": [
+    {
+      "timestamp": "2026-03-25T14:13:33Z",
+      "correlation_id": "f4c8bd2b-f95d-40c4-86a0-1b6ed6da8958",
+      "actor": "gmail_watcher",
+      "action_type": "error",
+      "target": "gmail_api",
+      "error": "fetch_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-25T14:14:59Z",
+      "correlation_id": "32a4d797-1c05-47ac-883e-a8640c149c20",
+      "actor": "twitter_watcher",
+      "action_type": "error",
+      "target": "twitter",
+      "error": "session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-25T14:14:59Z",
+      "correlation_id": "8052de6a-ad39-4990-8f55-054bb8d2ed4b",
+      "actor": "facebook_watcher",
+      "action_type": "error",
+      "target": "facebook",
+      "error": "messages_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-25T14:15:08Z",
+      "correlation_id": "29a526a2-b15f-4668-8ac7-73a1740df58c",
+      "actor": "instagram_watcher",
+      "action_type": "error",
+      "target": "instagram",
+      "error": "dms_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-25T14:15:27Z",
+      "correlation_id": "379721ec-ad7a-4dfb-8458-6db13f596ac1",
+      "actor": "twitter_watcher",
+      "action_type": "error",
+      "target": "twitter",
+      "error": "messages_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-25T14:15:34Z",
+      "correlation_id": "17a50f37-a5ca-456c-a1fa-17fc5ab2ffa8",
+      "actor": "gmail_watcher",
+      "action_type": "error",
+      "target": "gmail_api",
+      "error": "fetch_failed",
+      "details": {
+        "consecutive_errors": 2,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}
